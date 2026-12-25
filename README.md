@@ -4,8 +4,6 @@ Le Sound Normalizer is a Windows desktop tool for people who watch films, series
 
 ![Three Le Sound Normalizer windows side by side: the cyan palette in the dark theme, the green palette in the dark theme and the cyan palette in the light theme. Each shows Normalize ON, input and normalized LED meters, compressor knobs with gain reduction, the oscilloscope, the output spectrum and the 17-band equalizer](assets/le-sound-normalizer-three-themes.png)
 
-> **About the screenshots:** the picture above is the running app on my own Windows computer, playing real audio. The pictures below were drawn by the application itself in a lab copy, with an invented signal instead of live audio.
-
 ## Tech stack
 
 | Layer | Technologies |
